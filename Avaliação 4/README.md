@@ -39,7 +39,7 @@ O sistema importa a planilha de Importação da MMC (`DIMENSION`, `NOMINAL`, `+T
 
 ## Pitch e vídeo (AV 05)
 
-- **Vídeo demonstrativo (YouTube, não listado):** https://youtu.be/8jH9H3iXC48
+- **Vídeo demonstrativo (YouTube, não listado):** https://youtu.be/NuD34-oR_Ak
 - **Slides do pitch:** [`AV05/09_pitch_schulz.pdf`](AV05/09_pitch_schulz.pdf) ([`.pptx`](AV05/09_pitch_schulz.pptx))
 - **Ficha de entrega** (links, divisão de papéis e roteiro resumido): [`AV05/10_roteiro_pitch_video.md`](AV05/10_roteiro_pitch_video.md)
 - **Roteiro completo do vídeo:** [`AV05/roteiro_video.pdf`](AV05/roteiro_video.pdf)
