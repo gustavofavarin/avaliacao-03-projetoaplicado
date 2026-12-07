@@ -1,0 +1,20 @@
+# Gerados pelo programa (07_gerador_certificado.py)
+dados/
+certificados/
+logs/
+
+# Gerados pelo build (build_exe.bat / PyInstaller)
+entrega_exe/
+build/
+dist/
+*.spec
+*.exe
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Sistema
+.DS_Store
+Thumbs.db

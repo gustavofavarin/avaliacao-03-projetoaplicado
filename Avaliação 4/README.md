@@ -16,6 +16,7 @@ O sistema importa a planilha de Importação da MMC (`DIMENSION`, `NOMINAL`, `+T
 | AV 02 | Modelagem e implementação do banco SQLite | `AV02/01_estrutura.md`, `AV02/02_dicionario.md`, `AV02/03_banco.sql` |
 | AV 03 | MVP Parte 1: classes POO + persistência | `04_classes.py`, `05_main.py`, `06_mvp_parte1.md`, `AV03/` |
 | AV 04 | MVP final: ETL + motor de certificados + interface + executável | `07_gerador_certificado.py`, `08_mvp_final_manual.md`, `build_exe.bat`, `tests/`, `exemplos/` |
+| AV 05 | Pitch técnico-comercial (CalibraCert): slides, vídeo demonstrativo e ficha de entrega | `AV05/09_pitch_schulz.pdf`, `AV05/09_pitch_schulz.pptx`, `AV05/10_roteiro_pitch_video.md`, `AV05/roteiro_video.pdf` |
 
 ## Estrutura do repositório
 
@@ -23,6 +24,7 @@ O sistema importa a planilha de Importação da MMC (`DIMENSION`, `NOMINAL`, `+T
 ├── AV01/                          # documento da AV 01
 ├── AV02/                          # estrutura, dicionário e script SQL da AV 02
 ├── AV03/                          # documento consolidado da AV 03
+├── AV05/                          # pitch (slides), ficha de entrega e roteiro do vídeo da AV 05
 ├── 04_classes.py                  # AV 03 - classes de domínio e BancoDados
 ├── 05_main.py                     # AV 03 - demonstração no terminal
 ├── 06_mvp_parte1.md               # AV 03 - documentação
@@ -34,6 +36,13 @@ O sistema importa a planilha de Importação da MMC (`DIMENSION`, `NOMINAL`, `+T
 ├── requirements.txt
 └── docs/img/                      # imagens do manual
 ```
+
+## Pitch e vídeo (AV 05)
+
+- **Vídeo demonstrativo (YouTube, não listado):** [cole aqui o link do vídeo]
+- **Slides do pitch:** [`AV05/09_pitch_schulz.pdf`](AV05/09_pitch_schulz.pdf) ([`.pptx`](AV05/09_pitch_schulz.pptx))
+- **Ficha de entrega** (links, divisão de papéis e roteiro resumido): [`AV05/10_roteiro_pitch_video.md`](AV05/10_roteiro_pitch_video.md)
+- **Roteiro completo do vídeo:** [`AV05/roteiro_video.pdf`](AV05/roteiro_video.pdf)
 
 ## Como executar
 
