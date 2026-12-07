@@ -8,11 +8,11 @@
 
 | Item | Link |
 |---|---|
-| Vídeo demonstrativo no YouTube (Não Listado) | [cole aqui o link do vídeo] |
+| Vídeo demonstrativo no YouTube (Não Listado) | https://youtu.be/8jH9H3iXC48 |
 | Repositório GitHub final (AV 01 a AV 05) | https://github.com/gustavofavarin/avaliacao-03-projetoaplicado |
 | Apresentação do pitch | `09_pitch_schulz.pdf` (enviado no mesmo .ZIP) |
 
-O link do vídeo foi testado em janela anônima do navegador e abre sem login: [ ] sim
+O link do vídeo foi testado em janela anônima do navegador e abre sem login: [x] sim
 
 ## 2. Divisão de papéis na apresentação
 
@@ -30,7 +30,7 @@ O link do vídeo foi testado em janela anônima do navegador e abre sem login: [
 5. **Demonstração ao vivo (Vinícios, ~3:00):** abrir o `Schulz_Calibracao.exe`, importar a planilha com erros (recusada, nada gravado), importar as planilhas válidas, conferir o saneamento no SQLite e emitir um certificado APROVADO (703.1305) e um REPROVADO (703.1208).
 6. **Ganhos e roadmap (Gustavo, ~1:00):** comparativo antes e depois, próximos passos (piloto, assinatura digital, integração ERP/MES e dashboard gerencial) e encerramento.
 
-**Duração prevista:** cerca de 8 minutos (dentro da faixa de 5 a 10 minutos).
+**Duração do vídeo:** 6 min 31 s (dentro da faixa de 5 a 10 minutos).
 
 O roteiro completo do vídeo, com falas, cliques e consultas SQL, está em [`roteiro_video.pdf`](roteiro_video.pdf).
 
